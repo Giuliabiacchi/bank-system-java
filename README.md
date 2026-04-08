@@ -26,32 +26,29 @@ bank-system-java/
 ├── Main.java
 └── Conta.java
 
+## Conceitos aplicados
+- Estrutura de classes
+- Encapsulamento
+- Controle de fluxo (if/else, switch)
+- Interação com usuário via terminal
+- Organização de código
+
+## Próximos passos
+- Implementar múltiplas contas
+- Adicionar sistema de login
+- Criar histórico de transações
+- Persistência de dados
+
+⸻
+
+## Autora
+
+Giulia Biacchi
+
 ## Como executar
 
 ```bash 
 cd src
 javac *.java
 java Main
-
-## Conceitos Aplicados 
-
-- Estrutura de classes 
-- Encapsulamento
-- Controle de fluxo (if/else, switch)
-- Interação com o usuário via terminal 
-- Organização de código 
-
-
-
-## Próximos passos 
-- Implementar múltiplas contas
-- Adicionar sistema de login
-- Criar histórico de transações 
-- Persistência de dados
-
----
-
-##  Autora
-Giulia Biacchi
-
 
